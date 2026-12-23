@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Launch Readiness Check — 20 yes/no questions</title>
+  <meta name="description" content="A free 20-question pre-launch check for solo developers and indie hackers. Runs in your browser.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <p class="eyebrow">For solo developers and indie hackers</p>
+      <h1>Launch Readiness Check</h1>
+      <p class="lead">Answer 20 yes/no questions. Find out what blocks your launch, what can wait, and what to do today.</p>
+      <p class="privacy">Free. No sign-up. Your answers stay in this browser.</p>
+    </header>
+
+    <noscript><p>This check needs JavaScript. Nothing is sent anywhere.</p></noscript>
+
+    <section id="quiz">
+      <div class="progress">
+        <span id="progress-text" aria-live="polite">0 of 20 answered</span>
+        <progress id="progress-bar" max="20" value="0" aria-label="Questions answered"></progress>
+      </div>
+      <form id="quiz-form" novalidate>
+        <div id="questions"></div>
+        <p id="form-message" class="form-message" role="alert"></p>
+        <button type="submit" class="button primary">See my result</button>
+      </form>
+    </section>
+
+    <section id="result" hidden>
+      <h2 id="verdict" class="badge" tabindex="-1"></h2>
+      <p id="verdict-note"></p>
+
+      <h2>Top 3 Actions for Today</h2>
+      <ol id="top-actions" class="top-actions"></ol>
+
+      <div class="actions">
+        <button type="button" id="copy" class="button">Copy Summary</button>
+        <button type="button" id="retake" class="button">Retake</button>
+      </div>
+      <p id="copy-status" role="status"></p>
+      <textarea id="copy-fallback" rows="8" readonly hidden aria-label="Summary text"></textarea>
+
+      <div id="groups"></div>
+
+      <aside class="cta">
+        <h2>Want the fix for each item?</h2>
+        <p>The <strong>Launch Readiness Action Guide</strong> (PDF) covers all 20 decisions: why it matters, the minimum fix, when it is done, and the over-engineering trap to skip.</p>
+        <!-- GUMROAD_URL: replace the href below with your Gumroad product URL -->
+        <a class="button primary" href="https://gumroad.com" data-placeholder="GUMROAD_URL" rel="noopener">Get the guide — $9</a>
+      </aside>
+      <p class="disclaimer">General information, not legal, tax or security advice.</p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
